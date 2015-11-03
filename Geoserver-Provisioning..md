@@ -5,7 +5,7 @@ Provisioning a brand new geoserver.
 -----------------------------------
 1.  Set up ssh keys and ensure the provisioning user account can ssh into the new machine.
 2.  Remove password request for the provisioning user account in `/etc/sudoers`.
-3   Install [docker](https://docs.docker.com/installation/ubuntulinux/) on the machine if it's not installed.
+3.  Install [docker](https://docs.docker.com/installation/ubuntulinux/) on the machine if it's not installed.
 4.  Clone the repository into your dev box by running `git clone https://github.com/unicefuganda/necoc.git`
 5.  Change current working directory to `<PROJECT_ROOT>/geoserver/provision`
 6.  Provision the geoserver by running `ansible-playbook -i production provision.yaml --extra-vars "ansible_ssh_user=<YOUR_SSH_USERNAME>"`  
