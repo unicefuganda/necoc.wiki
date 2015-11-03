@@ -17,4 +17,4 @@ Deploy on a provisioned machine (existing server).
 1.  On your dev box, change current working directory to `<PROJECT_ROOT>/deployment/ansible`
 2.  Run `ansible-playbook -i production deploy.yaml --extra-vars "api_token=<RAPID_PRO_API_TOKEN> ansible_ssh_user=<YOUR_SSH_USERNAME> email_password=<EMAIL_PASSWORD> clean_db=False local=True load_data=False"`
 
-> Note: Ansible deployment scripts have been tested on Debian Linux distributions.
+> Note: Ansible deployment scripts have been tested only on Debian Linux distributions.

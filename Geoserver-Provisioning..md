@@ -10,17 +10,23 @@ Provisioning a brand new geoserver.
 5.  Change current working directory to `<PROJECT_ROOT>/geoserver/provision`
 6.  Provision the geoserver by running `ansible-playbook -i production provision.yaml --extra-vars "ansible_ssh_user=<YOUR_SSH_USERNAME>"`  
 
-> Note: Ansible deployment scripts have been tested on Debian Linux distributions.
+> Note: Ansible deployment scripts have been tested only on Debian Linux distributions.
 
 Configuring the Geoserver
 -------------------------
-1.  Access the provisioned geoserver via `http://<YOUR_PUBLIC_IP>:8080/geoserver/web/`
-2.  Login with your geoserver credentials
-3.  Click `Work Spaces` on the left nav and then click `Add new workspace`.
-
+1.  Access the provisioned geoserver via `http://<YOUR_PUBLIC_IP>:8080/geoserver/web/`.
+2.  Login with your geoserver credentials.
+3.  Click `Work Spaces` on the left nav and then click `Add new workspace`. Fill in the data as show below and save.
+	[[images/workspace.png]]
 4.  Click `Stores` on the left nav and then click `Add new store`.
-5.  Select `Shape file` from the Vector Data Sources and enter the information as shown below.
+5.  Select `Shape file` from the Vector Data Sources
+	[[images/store.png]]
+6. 	Import the data files as shown below.
+	[[images/add_store.png]]
 6.  Click Publish Action
+	[[images/publish.png]]
 7.  Under the `Coordinate Reference System` form section change the Declared SRS to `EPSG:102113` by searching `WGS84`
+	[[images/crs.png]]
 8.  Under the `Bounding Boxes` form section click `Compute from data` and `Compute from native bounds`
+	[[images/bounding_box.png]]
 9   Click Save.
